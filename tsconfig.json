@@ -1,0 +1,1 @@
+{"compilerOptions":{"esModuleInterop":true,"forceConsistentCasingInFileNames":true,"module":"CommonJS","moduleResolution":"Node","resolveJsonModule":true,"skipLibCheck":true,"strict":true,"target":"ES2022","types":["node","@playwright/test"]},"include":["tests/**/*.ts","pages/**/*.ts","playwright.config.ts"]}

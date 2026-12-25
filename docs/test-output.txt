@@ -1,0 +1,11 @@
+
+Running 6 tests using 2 workers
+
+  ✓  1 [chromium] › tests/login.spec.ts:33:5 › SauceDemo Login — data-driven (JSON) › TC-LOGIN-01: Successful login with valid credentials (standard_user) (3.5s)
+  ✓  2 [chromium] › tests/login.spec.ts:33:5 › SauceDemo Login — data-driven (JSON) › TC-LOGIN-02: Unsuccessful login with invalid username and password (3.8s)
+  ✓  3 [chromium] › tests/login.spec.ts:33:5 › SauceDemo Login — data-driven (JSON) › TC-LOGIN-03: Unsuccessful login with locked out user (3.0s)
+  ✓  4 [chromium] › tests/login.spec.ts:33:5 › SauceDemo Login — data-driven (JSON) › TC-LOGIN-04: Unsuccessful login with empty username and password (3.3s)
+  ✓  5 [chromium] › tests/login.spec.ts:33:5 › SauceDemo Login — data-driven (JSON) › TC-LOGIN-05: Unsuccessful login with valid username but empty password (3.2s)
+  ✓  6 [chromium] › tests/login.spec.ts:33:5 › SauceDemo Login — data-driven (JSON) › TC-LOGIN-06: Unsuccessful login with valid username but wrong password (3.0s)
+
+  6 passed (11.6s)

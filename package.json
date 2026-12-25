@@ -1,0 +1,25 @@
+{
+  "author": "Afrin Akter Achol (achol358)",
+  "description": "Ostad SQA Module 17 Assignment \u2014 Playwright data-driven login tests for saucedemo.com using Page Object Model and JSON test data",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "playwright",
+    "saucedemo",
+    "sqa",
+    "page-object-model",
+    "data-driven-testing"
+  ],
+  "license": "MIT",
+  "name": "module17-saucedemo-playwright",
+  "private": true,
+  "scripts": {
+    "report": "playwright show-report",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "version": "1.0.0"
+}
