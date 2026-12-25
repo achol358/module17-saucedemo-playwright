@@ -151,6 +151,6 @@ because of a wrong assumption about the target application. Always check
 the real DOM (e.g. with Playwright's codegen / locator picker or browser
 DevTools) and run the tests before trusting generated locators.
 
-> Note: the draft above was AI-generated and then reviewed, corrected and
-> verified by running the full suite against the live site. I am not
-> claiming a specific AI tool was used beyond that review process.
+> Note: the draft above was generated with GitHub Copilot (Free), then
+> reviewed, corrected and verified by running the full suite against the
+> live site.
